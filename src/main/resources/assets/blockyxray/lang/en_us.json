@@ -1,0 +1,8 @@
+{
+  "key.category.blockyxray.main": "BlockyXray",
+  "key.blockyxray.toggle": "Toggle X-ray",
+  "key.blockyxray.gui": "Open BlockyXray",
+  "key.blockyxray.preset": "Next preset",
+  "key.blockyxray.hide": "Toggle block hiding",
+  "key.blockyxray.range": "Cycle chunk range"
+}
